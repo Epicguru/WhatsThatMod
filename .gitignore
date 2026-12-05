@@ -371,3 +371,6 @@ Source/packages/
 Source/Content/Unity/RimVibes Bundles/Temp/
 
 ZooHelper/Assemblies/
+# RimWorld 1.7 generated asset packs
+Assets.zip
+Assets.zip.*
